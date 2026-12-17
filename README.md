@@ -234,36 +234,6 @@ I enjoy taking complex ideas, understanding how they work underneath the abstrac
 
 
 
-# `04` // GITHUB TELEMETRY
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%" align="center">
-
-<h3>GITHUB ACTIVITY</h3>
-
-<p>
-<a href="https://github.com/ArulSrivastva">
-<img src="https://img.shields.io/github/followers/ArulSrivastva?label=FOLLOWERS&style=for-the-badge&color=00F5FF&labelColor=0A0E1A" />
-</a>
-</p>
-
-<p>
-<a href="https://github.com/ArulSrivastva?tab=repositories">
-<img src="https://img.shields.io/github/stars/ArulSrivastva?label=TOTAL%20STARS&style=for-the-badge&color=7C3AED&labelColor=0A0E1A" />
-</a>
-</p>
-
-<p>
-<img src="https://img.shields.io/github/created-at/ArulSrivastva/ArulSrivastva?label=PROFILE%20CREATED&style=for-the-badge&color=FF00E5&labelColor=0A0E1A" />
-</p>
-
-</td>
-
-<td width="50%" align="center">
 
 <h3>CODING STREAK</h3>
 
