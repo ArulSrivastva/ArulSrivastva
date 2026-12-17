@@ -312,29 +312,6 @@ ONLINE
 
 
 
-# `06` // PERSONAL MODULE
-
-<details>
-<summary><b>ACCESS PERSONAL MODULE</b></summary>
-
-<br>
-
-```text
-> Loading...
-
-[OK] Sketching
-[OK] Clash Royale strategy
-[OK] Fitness tracking
-[OK] Technical rabbit holes
-
-> Module loaded.
-```
-
-When I'm not coding, I spend time sketching, planning Clash Royale strategies, tracking fitness, and exploring technical rabbit holes.
-
-</details>
-
----
 
 # `07` // CONNECT
 
